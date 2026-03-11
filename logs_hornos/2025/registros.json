@@ -1,0 +1,66 @@
+[
+    {
+        "horno": "1",
+        "evento": "PRODUCCION",
+        "fecha": "10/02/2025",
+        "mes": "Febrero",
+        "comentarios": "",
+        "id": "20260310163800856580"
+    },
+    {
+        "horno": "2",
+        "evento": "PRODUCCION",
+        "fecha": "01/05/2025",
+        "mes": "Mayo",
+        "comentarios": "",
+        "id": "20260310163828770661"
+    },
+    {
+        "horno": "3",
+        "evento": "PRODUCCION",
+        "fecha": "01/01/2025",
+        "mes": "Enero",
+        "comentarios": "",
+        "id": "20260310163848991096"
+    },
+    {
+        "horno": "4",
+        "evento": "REPARACION",
+        "fecha": "01/01/2025",
+        "mes": "Enero",
+        "comentarios": "",
+        "id": "20260310163911707558"
+    },
+    {
+        "horno": "5",
+        "evento": "FALLA",
+        "fecha": "01/01/2025",
+        "mes": "Enero",
+        "comentarios": "",
+        "id": "20260310164011286802"
+    },
+    {
+        "horno": "6",
+        "evento": "PRODUCCION",
+        "fecha": "01/06/2025",
+        "mes": "Junio",
+        "comentarios": "301026695\t1 pza \tDESFOGUE DE AIRE CRISOL LAMINA.\t$1,609.20\n301028711\t1 pza\tVALVULA DE DESFOGUEGEMU 514 50D 1 9102 1KURTZ KW015232\t$10,461.50\n301026697\t1 pza\tMANGUERA METALICA 3 MTR LT \t$1,070.00\n301026698\t3 pza\t MANGUERA METALICA 1.5 MTR LT\t$2,004\n301025183\t10 mts\tCable para alta temperatura calibre 2/0.\t$15,900.00\n301027744\t4 pza\tWEIDMULLER CLEMA DE PASO WDU70N/35CLAVE:9512190000\t$656.00\n301028858\t2 pzas\tALOJAMIENTO SOCKET CONECTOR ELECTRICODE POTENCIA MACHO HORNO HINDELANRTC EC-E4-2\t$6,300\n301028277\t1 pza \tCRISOL MORGAN BG 1525 SF H1050 LTP MIT U\t$220,000\n303045730\t4 cajas \tMANTA CERAMICA SUPER WOOL 50 MM\t$4,692\n301028851\t1 pza\tCARCAZA CONECTOR ELECTRICO DE POTENCIAHEMBRA HORNO HINDENLANRTC EC-M4-F15\t$10,864\n301026691\t1 pza\tValvula de escape rapido SE-1/4-B\t$1,160.00\n301026690\t1 pza\tFiltro de desfogue FESTO amte-m-h-g14\t$45.00\n\t\tTOTAL\t$274,761.70\n",
+        "id": "20260310164041114383"
+    },
+    {
+        "horno": "7",
+        "evento": "FALLA",
+        "fecha": "01/01/2025",
+        "mes": "Enero",
+        "comentarios": "",
+        "id": "20260310164100192988"
+    },
+    {
+        "horno": "8",
+        "evento": "REPARACION",
+        "fecha": "01/01/2025",
+        "mes": "Enero",
+        "comentarios": "",
+        "id": "20260310164152702359"
+    }
+]
