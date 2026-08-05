@@ -48,14 +48,6 @@
         "id": "20260310163437088262"
     },
     {
-        "horno": "3",
-        "evento": "REPARACION",
-        "fecha": "02/03/2026",
-        "mes": "Marzo",
-        "comentarios": "",
-        "id": "20260310163537634167"
-    },
-    {
         "horno": "7",
         "evento": "FALLA",
         "fecha": "01/01/2026",
@@ -64,19 +56,43 @@
         "id": "20260310163618000639"
     },
     {
-        "horno": "8",
-        "evento": "REPARACION",
-        "fecha": "01/01/2026",
-        "mes": "Enero",
+        "horno": "3",
+        "evento": "PRODUCCION",
+        "fecha": "16/04/2026",
+        "mes": "Abril",
         "comentarios": "",
-        "id": "20260310163646433703"
+        "id": "20260417160116363653"
+    },
+    {
+        "horno": "1",
+        "evento": "REPARACION",
+        "fecha": "24/04/2026",
+        "mes": "Abril",
+        "comentarios": "",
+        "id": "20260424105955557706"
+    },
+    {
+        "horno": "3",
+        "evento": "FALLA",
+        "fecha": "10/03/2026",
+        "mes": "Marzo",
+        "comentarios": "",
+        "id": "20260428074544939252"
+    },
+    {
+        "horno": "1",
+        "evento": "PRODUCCION",
+        "fecha": "06/06/2026",
+        "mes": "Junio",
+        "comentarios": "PENDIE NTE AGREGAR MATERIAL \n",
+        "id": "20260731082918237850"
     },
     {
         "horno": "2",
         "evento": "FALLA",
-        "fecha": "10/03/2026",
-        "mes": "Marzo",
-        "comentarios": "SE CAMBI RESISTENCIAS ",
-        "id": "20260311060304010272"
+        "fecha": "15/07/2026",
+        "mes": "Julio",
+        "comentarios": "",
+        "id": "20260731083103382424"
     }
 ]

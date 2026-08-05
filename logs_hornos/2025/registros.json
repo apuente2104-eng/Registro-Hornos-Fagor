@@ -56,11 +56,19 @@
         "id": "20260310164100192988"
     },
     {
-        "horno": "8",
-        "evento": "REPARACION",
+        "horno": "1",
+        "evento": "FALLA",
         "fecha": "01/01/2025",
         "mes": "Enero",
         "comentarios": "",
-        "id": "20260310164152702359"
+        "id": "20260731083520772527"
+    },
+    {
+        "horno": "8",
+        "evento": "FALLA",
+        "fecha": "01/01/2025",
+        "mes": "Enero",
+        "comentarios": "",
+        "id": "20260731145937950787"
     }
 ]
